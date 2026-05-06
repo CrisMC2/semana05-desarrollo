@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      PASO 5 – CSR: Este archivo es el "shell" vacío que recibe el servidor.
+      Al hacer "Ver código fuente" verás solo este HTML estático — sin contenido.
+      React inyecta todo el árbol DOM en <div id="root"> una vez que carga el bundle JS.
+      Meta tags de SEO y viewport DEBEN estar aquí (no en JSX) porque los crawlers
+      y el navegador los leen ANTES de ejecutar JavaScript.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AstroMetrics – Panel de control de misiones espaciales en tiempo real." />
+    <meta name="theme-color" content="#020817" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>AstroMetrics | Mission Control</title>
+  </head>
+  <body>
+    <!-- div#root vacío: CSR inyecta aquí todo el árbol de componentes React -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
